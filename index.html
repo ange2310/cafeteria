@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PastelCoffee</title>
+    <style>
+        * {
+            text-align: center;
+
+        }
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #fbe5ed;
+            margin: 0;
+            padding: 0;
+        }
+        .presentation {
+            
+            background-image: url('image/cofee.jpg');
+            background-size: cover; /*La imagen cubre todo el espacio*/
+            background-position: center; /*centra la imagen*/
+            background-repeat: no-repeat; /*no repite la imagen en tipo collage*/
+            height: 600px;
+            width: 520px;
+            border-radius: 40px; /*bordes redondeados*/
+            display: flex; /*utiliza flexbox para centrar el contenido*/
+            justify-content: center;/*centra horizontalmente*/
+            align-items: center;/*centra verticalmente*/
+            margin: 0 auto; /*centra el contenedor en la pagina*/
+            margin-top: 20px;
+        }
+        header{
+            background-color:rgb(255, 255, 255, 0.5);
+            height: 80px;
+            display: flex;
+            position: sticky;
+            z-index: 1000; /*mantiene el header por encima*/
+            top: 0;
+            justify-content: space-between; /*espacio entre el título y el menú*/
+            align-items: center; /*centra verticalmente*/
+        }
+        
+        .divfooter {
+            background-color: #f2dede;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+        a{
+            text-decoration: none;
+        }
+        ul{
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            padding: 0;
+        }
+        button{
+            background-color: #f2dede;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        button:hover {
+            background-color: #e6b8b7;
+        }
+        .us{
+            background-color: rgb(255, 255, 255, 0.5);
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+        }
+        .menu{
+            background-color: rgb(255, 255, 255, 0.5);
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+
+        }
+        .opciones li{
+            background-color: #f2dede;
+            margin: 0 auto;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 20PX;
+
+        }
+        .tabla{
+            background-color: rgb(255, 255, 255, 0.5);
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            
+        }
+        .formContact{
+            background-color: rgba(239, 190, 223, 0.5);
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            width: 50%;
+        }
+        input[type="text"]{
+            width: 80%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 20px;
+        }
+        
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0 auto;
+            text-align: center;
+        }
+        th, td{
+            background-color: #f2dede;
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Pastel Coffee</h1>
+            <ul>
+                <li>
+                    <a href="#section2">Nosotros</a>
+                </li>
+                <li>
+                    <a href="#section3">Menú</a>
+                </li>
+                <li>
+                    <a href="#contacto">Contactanos</a>
+                </li>
+            </ul>
+
+    </header>
+    <main>
+        <div class="presentation">
+            <section id="section1">
+                <h1>
+                    Disfruta de la serenidad
+                </h1>
+                <p> Una experiencia única de café y pastel en un ambiente acogedor.</p>
+                <button onclick="window.location.href='#section3'">Explora nuestro menú</button>
+            </section>
+        </div>
+
+        <section id="section2">
+            <div class="us">
+                <h2>
+                    Nuestra historia
+                </h2>
+                <article>
+                    <p>
+                        Somos una cafetería familiar con más de 10 años de experiencia en la creación de recetas únicas y deliciosas.
+                    </p>
+                    <p>
+                        Nuestro compromiso es ofrecer productos de alta calidad y un ambiente acogedor para que cada visita sea especial.
+                    </p>
+                    <p>
+                        Ven y descubre por qué Pastel Coffee es el lugar favorito de muchos amantes del café y los pasteles.
+                    </p>
+                </article>
+            </div>
+        </section>
+        <section id="section3">
+            <div class="menu">
+                <h2 class="tituloMenu">
+                    Menú del día
+                </h2>
+                <ul class="opciones">
+                    <li>
+                        Rose Latte 
+                    </li>
+                    <li>
+                        Lavender Cappuccino
+                    </li>
+                    <li>
+                        Matcha Cheesecake
+                    </li>
+                    <li>
+                        Croissant de Almendra
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section id="tableProducts" class="tabla">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Precio</th>
+                        <th>Descripción</th>
+                        <hr>
+                    </tr>
+                    <tr>
+                        <td>Rose Latte</td>
+                        <td>$5000</td>
+                        <td>Café con infusión de rosa y leche espumosa.</td>
+                    </tr>
+                    <tr>
+                        <td>Lavender Cappuccino</td>
+                        <td>$5500</td>
+                        <td>Cappuccino con un toque de lavanda aromática.</td>
+                    </tr>
+                    <tr>
+                        <td>Matcha Cheesecake</td>
+                        <td>$7000</td>
+                        <td>Tarta de queso con sabor a té verde matcha.</td>
+                </thead>
+            </table>
+        </section>
+        <hr>
+        <section id="contacto">
+            <div class="formContact">
+                <form>
+                    <h2>Contactanos</h2>
+                    <p>Nos encanta escuchar tus comentarios y sugerencias. ¡Contáctanos!</p>
+                    <label for="name">Nombre Completo</label>
+                    <br>
+                    <input type="text" id="name" name="name" placeholder="Tu nombre Completo" required>
+                    <br>
+                    <label for="email">Correo Electrónico</label>
+                    <br>
+                    <input type="text" id="email" name="email" placeholder="ejemplo@correo.com" required>
+                    <br>
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </section>
+        <footer>
+            <div class="divfooter">
+                <p> 2024 Pastel Coffee. Todos los derechos reservados</p>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+</html>
